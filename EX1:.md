@@ -12,12 +12,23 @@ Fer una de las 3 estrategies que descriu Tiqqun a l'article i portar-la a terme 
 
 **PROPOSTA**
 
-Durant una setmana he estat modificant puntualment la ubicació amb l'aplicació _FAKEGPS Free_ per veure quin impacte podria tenir això en la meva vida diaria i quina relació establia amb la estrategia #3 de tiqqun, la boira, on propose confondre les estratègies de transparència, trobar un ritme propi i autogestionar els sentits.
+Durant una setmana he estat modificant puntualment la ubicació amb l'aplicació _FAKEGPS Free_ per veure quin impacte podria tenir això en la meva vida diària i quina relació establia amb la estratègia #3 de tiqqun, la boira, on propose confondre les estratègies de transparència, trobar un ritme propi i autogestionar els sentits. El gest de modificar la meva ubicació (La ubicació del meu dispositiu?) ha generat diferents situacions, la majoria, més incòmodes per a mi que per a la intel·ligència artificial de google. 
 
-![ ]() 
-![ ]() 
-![ ]() 
-![ ]() 
-![ ]() 
-![ ]() 
-![ ]() 
+
+Google Fotos em recorda els llocs on he estat automàticament i fa carpetes
+![ ](https://github.com/maxazc/APUNTS-SOCIOTECHs/blob/master/Captura%20de%20pantalla%202018-10-24%20a%20las%2013.50.10.png?raw=true) ![ ](https://github.com/maxazc/APUNTS-SOCIOTECHs/blob/master/Captura%20de%20pantalla%202018-10-24%20a%20las%2013.50.06.png?raw=true) 
+
+Buscant la ruta més ràpida a peu per anar a renovar-me el DNI
+![ ](https://github.com/maxazc/APUNTS-SOCIOTECHs/blob/master/Captura%20de%20pantalla%202018-10-24%20a%20las%2013.50.24.png?raw=true)
+ 
+Buscant una "biblioteca" al google maps per passar una estona
+![ ](https://github.com/maxazc/APUNTS-SOCIOTECHs/blob/master/Captura%20de%20pantalla%202018-10-24%20a%20las%2013.50.31.png?raw=true) 
+
+Rain Alarm a Malasia
+![ ](https://github.com/maxazc/APUNTS-SOCIOTECHs/blob/master/Captura%20de%20pantalla%202018-10-24%20a%20las%2013.50.41.png?raw=true) 
+
+Reseña a Google Maps
+![ ](https://github.com/maxazc/APUNTS-SOCIOTECHs/blob/master/Captura%20de%20pantalla%202018-10-24%20a%20las%2013.50.49.png?raw=true) 
+
+A Nairobi no hi ha bicing
+![ ](https://github.com/maxazc/APUNTS-SOCIOTECHs/blob/master/Captura%20de%20pantalla%202018-10-24%20a%20las%2013.50.57.png?raw=true) 

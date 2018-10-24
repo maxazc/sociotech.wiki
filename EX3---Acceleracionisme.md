@@ -19,6 +19,8 @@ Segons Marian Garrido a Mujeres Mirando Mujeres. Arte y Género [(font)](http://
 Com a proposta per aquest exercici he dinat amb monster, no amb aigua com de costum.
 
 
+![](https://github.com/maxazc/APUNTS-SOCIOTECHs/blob/master/Captura%20de%20pantalla%202018-10-24%20a%20las%2015.06.36.png?raw=true)
+
 
 
 

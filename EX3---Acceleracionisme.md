@@ -1,5 +1,3 @@
-### EX3 - acceleracionisme
-
 **INTRO** 
 
 En teoría política y teoría social, el aceleracionismo es la idea que el capitalismo, o ciertos procesos tecnológicos que lo caracterizan, debieran ser expandidos, reutilizados y/o acelerados para generar un cambio social. [(font)](https://es.wikipedia.org/wiki/Aceleracionismo) 

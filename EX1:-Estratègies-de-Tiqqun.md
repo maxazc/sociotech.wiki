@@ -16,7 +16,7 @@ Fer una de las 3 estrategies que descriu Tiqqun a l'article i portar-la a terme 
 
 **PROPOSTA**
 
-Durant una setmana he estat modificant puntualment la ubicació amb l'aplicació _FAKEGPS Free_ per veure quin impacte podria tenir això en la meva vida diària i quina relació establia amb la estratègia #3 de tiqqun, la boira, on propose confondre les estratègies de transparència, trobar un ritme propi i autogestionar els sentits. El gest de modificar la meva ubicació (La ubicació del meu dispositiu?) ha generat diferents situacions, la majoria, més incòmodes per a mi que per a la intel·ligència artificial de google. 
+Durant una setmana he estat modificant puntualment la ubicació amb l'aplicació _FAKEGPS Free_ per veure quin impacte podria tenir això en la meva vida diària i quina relació establia amb la estratègia #3 de tiqqun, la boira. El gest de modificar la meva ubicació (La ubicació del meu dispositiu?) ha generat diferents situacions, la majoria, més incòmodes per a mi que per a la intel·ligència artificial de google. 
 
 
 

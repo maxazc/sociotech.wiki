@@ -10,8 +10,7 @@ Fer una web en html i css si eso
 
 He fet una web per provar
 
-[https://github.com/maxazc/sociotech/blob/master/webarte]
-(https://github.com/maxazc/sociotech/blob/master/webarte)
+[https://github.com/maxazc/sociotech/blob/master/webarte](https://github.com/maxazc/sociotech/blob/master/webarte)
 
 i després he recordat que vaig fer una web molt més tocha 
 

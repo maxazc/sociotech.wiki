@@ -23,5 +23,5 @@ Nace a partir de la aprovación de una ley que hace legal a los ISP (servicio de
 
 Poemes escrits per treballadors humans a canvi de molts pocs cèntims per una plataforma online. 
 
-![](https://github.com/maxazc/sociotech/blob/master/Captura%20de%20pantalla%202018-11-19%20a%20las%2023.13.53.png)
+![](https://github.com/maxazc/sociotech/blob/master/Captura%20de%20pantalla%202018-11-19%20a%20las%2023.13.53.png)![](https://github.com/maxazc/sociotech/blob/master/Captura%20de%20pantalla%202018-11-19%20a%20las%2023.13.58.png)![](https://github.com/maxazc/sociotech/blob/master/Captura%20de%20pantalla%202018-11-19%20a%20las%2023.14.04.png)
 

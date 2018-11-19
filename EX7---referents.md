@@ -7,7 +7,7 @@ Un bot genera les imatges més segures i les menys segures pel treball segons l'
 ![](https://possiblebodies.constantvzw.org/inventory/assets/prob_0001_1000_10.0_0.04__1546.jpg)
 ![](https://possiblebodies.constantvzw.org/inventory/assets/prob_0000_1000_10.0_0.04__151.jpg)
 
-Imatge molt segura pel treball i imatge poc segura pel treball
+Imatge poc segura pel treball i imatge molt segura pel treball
 // 
 https://open_nsfw.gitlab.io/
 https://github.com/yahoo/open_nsfw
@@ -19,8 +19,9 @@ Nace a partir de la aprovación de una ley que hace legal a los ISP (servicio de
 // https://slifty.github.io/internet_noise/ 
 
 # [9-Eyes](http://makeinternetnoise.com/)
-> Amazon Mechanical Turk (mTurk) is a website for completing tasks for pay. It's a cloud based data platform designed to connect people who need work done (Requesters) with people who are willing to do it (Workers). The anonymous creator of MechanicalTurk Poems asked for a brief poem. “Write a short poem about your work,” it read. “Do not plagiarize. The poem can be as short or as long as you would like.” He calls it a “sort of anthropological experiment” that attempts to peel back the layers of artifice to get to the true realities of precarious gig economy labor. ([font](https://theoutline.com/post/2564/amazon-mechanical-turk-poetry?zd=1&zi=g6mwgnsl))
+> Amazon Mechanical Turk (mTurk) is a website for completing tasks for pay. It's a cloud based data platform designed to connect people who need work done (Requesters) with people who are willing to do it (Workers). The anonymous creator of MechanicalTurk Poems asked for a brief poem. “Write a short poem about your work,” it read. “Do not plagiarize. The poem can be as short or as long as you would like.” He calls it a “sort of anthropological experiment” that attempts to peel back the layers of artifice to get to the true realities of precarious gig economy labor. ([font](https://theoutline.com/post/2564/amazon-mechanical-turk-poetry?zd=1&zi=g6mwgnsl)).
+
 Poemes escrits per treballadors humans a canvi de molts pocs cèntims per una plataforma online. 
 
-![](https://www.instagram.com/p/BmUXdRLhKEf/)
+![](https://github.com/maxazc/sociotech/blob/master/Captura%20de%20pantalla%202018-11-19%20a%20las%2023.13.53.png)
 
